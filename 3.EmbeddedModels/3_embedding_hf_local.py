@@ -4,5 +4,11 @@ embedding = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L
 
 text = "Delhi is the capital of India."
 
-result = embedding.embed_query(text)
+documents = [
+    "Delhi is the capital of India.",
+    "Paris is the capital of France.",
+    "Berlin is the capital of Germany.",
+]
+
+result = embedding.embed_documents(documents)
 print(str(result))
